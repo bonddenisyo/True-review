@@ -1,0 +1,10 @@
+{
+  "name": "true-reviews-extension",
+  "version": "1.0.0",
+  "description": "Chrome extension: detect fake restaurant reviews, cross-reference menus, rank by trust",
+  "type": "module",
+  "scripts": {
+    "build": "echo 'No build step needed — load as unpacked extension'",
+    "zip": "zip -r true-reviews.zip . --exclude '*.git*' --exclude 'node_modules/*'"
+  }
+}

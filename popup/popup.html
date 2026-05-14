@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>True Reviews — Settings</title>
+  <style>
+    body { font-family: 'Google Sans', sans-serif; width: 320px; padding: 16px; margin: 0; color: #222; }
+    h2 { font-size: 15px; margin: 0 0 16px; }
+
+    .key-row { margin-bottom: 14px; }
+    .key-label { display: flex; justify-content: space-between; align-items: center; margin-bottom: 4px; }
+    .key-label span { font-size: 12px; color: #555; }
+    .key-status { font-size: 11px; padding: 2px 7px; border-radius: 10px; font-weight: 500; }
+    .key-status.set { background: #e8f5e9; color: #2e7d32; }
+    .key-status.unset { background: #f5f5f5; color: #999; }
+
+    .key-input-wrap { display: flex; gap: 4px; }
+    input {
+      flex: 1; min-width: 0;
+      padding: 6px 8px; border: 1px solid #ccc; border-radius: 6px;
+      font-size: 12px; font-family: monospace;
+    }
+    input:focus { outline: none; border-color: #1a73e8; }
+
+    .icon-btn {
+      padding: 0 9px; border: 1px solid #ccc; border-radius: 6px;
+      background: #fff; cursor: pointer; font-size: 14px; color: #666;
+      display: flex; align-items: center;
+    }
+    .icon-btn:hover { background: #f5f5f5; }
+    .icon-btn.clear:hover { background: #fce8e6; border-color: #e53935; color: #c62828; }
+
+    .hint { font-size: 11px; color: #888; margin: 4px 0 0; }
+
+    #save {
+      width: 100%; padding: 8px; background: #1a73e8; color: #fff;
+      border: none; border-radius: 6px; cursor: pointer; font-size: 13px; margin-top: 4px;
+    }
+    #save:hover { background: #1558b0; }
+    .saved { color: #2e7d32; font-size: 12px; text-align: center; margin-top: 8px; display: none; }
+  </style>
+</head>
+<body>
+  <h2>True Reviews ✓</h2>
+
+  <div class="key-row">
+    <div class="key-label">
+      <span>Google Places API Key</span>
+      <span class="key-status unset" id="googleStatus">Not set</span>
+    </div>
+    <div class="key-input-wrap">
+      <input type="password" id="googleKey" placeholder="AIza..." />
+      <button class="icon-btn" id="googleToggle" title="Show / hide">👁</button>
+      <button class="icon-btn clear" id="googleClear" title="Clear">✕</button>
+    </div>
+    <p class="hint">Used to fetch menu items &amp; verify place type. Optional.</p>
+  </div>
+
+  <button id="save">Save settings</button>
+  <p class="saved" id="savedMsg">Settings saved ✓</p>
+
+  <script src="popup.js"></script>
+</body>
+</html>

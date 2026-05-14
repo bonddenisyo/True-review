@@ -1,0 +1,36 @@
+.tr-badge {
+  display: inline-flex;
+  padding: 4px 8px;
+  margin-bottom: 6px;
+  border-radius: 6px;
+  font-size: 12px;
+  font-family: 'Google Sans', sans-serif;
+}
+
+.tr-trusted    { background: #e8f5e9; border-left: 3px solid #2e7d32; }
+.tr-mixed      { background: #fff8e1; border-left: 3px solid #f9a825; }
+.tr-suspicious { background: #fce4ec; border-left: 3px solid #c62828; }
+
+.tr-score { font-weight: 600; }
+.tr-trusted    .tr-score { color: #2e7d32; }
+.tr-mixed      .tr-score { color: #e65100; }
+.tr-suspicious .tr-score { color: #c62828; }
+
+/* Restaurant name badge */
+#tr-name-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0;
+  padding: 3px 10px;
+  border-radius: 12px;
+  font-size: 12px;
+  font-family: 'Google Sans', sans-serif;
+  margin-top: 4px;
+}
+
+.tr-name-primary  { font-weight: 600; }
+.tr-name-reviews  { font-weight: 400; opacity: 0.8; }
+
+.tr-name-trusted    { background: #e8f5e9; color: #2e7d32; border: 1px solid #a5d6a7; }
+.tr-name-mixed      { background: #fff8e1; color: #e65100; border: 1px solid #ffe082; }
+.tr-name-suspicious { background: #fce4ec; color: #c62828; border: 1px solid #ef9a9a; }

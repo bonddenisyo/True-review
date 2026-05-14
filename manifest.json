@@ -1,0 +1,31 @@
+{
+  "manifest_version": 3,
+  "name": "True Reviews",
+  "description": "Detects fake reviews, cross-references menus, and ranks by trustworthiness",
+  "version": "1.0.0",
+  "permissions": [
+    "activeTab",
+    "storage"
+  ],
+  "host_permissions": [
+    "https://www.google.com/maps/*",
+    "https://maps.googleapis.com/*",
+    "https://places.googleapis.com/*"
+  ],
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://www.google.com/maps/*"],
+      "js": ["content.js"],
+      "css": ["content.css"],
+      "run_at": "document_idle"
+    }
+  ],
+  "action": {
+    "default_popup": "popup/popup.html",
+    "default_title": "True Reviews"
+  }
+}
