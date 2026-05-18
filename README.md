@@ -1,6 +1,6 @@
 # True Reviews
 
-A Chrome extension that helps you spot fake reviews and verify that a restaurant is what it claims to be — directly on Google Maps.
+A Chrome extension that helps you spot fake reviews and verify that a restaurant is what it claims to be - directly on Google Maps.
 
 ## What it does
 
